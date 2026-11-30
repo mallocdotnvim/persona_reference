@@ -1,4 +1,4 @@
-# Persona Locations in Real Life
+# Persona Locations IRL
 
 ## P5R — Persona 5 Royal
 
